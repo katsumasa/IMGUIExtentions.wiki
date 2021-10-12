@@ -6,5 +6,5 @@ Extends the EditorGUI class
 
 ### Static Methods
 
-| Graph| Create a Graph on the EditorGUI Layer.|
+| [Graph](https://github.com/katsumasa/IMGUIExtentions/wiki/EditorGUI.Graph)| Create a Graph on the EditorGUI Layer.|
 |:-----------|------------:|
