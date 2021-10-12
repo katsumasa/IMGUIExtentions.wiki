@@ -4,7 +4,7 @@ Welcome to the IMGUIExtentions wiki!
 
 ## Script Reference
 
-### UTJ.IMGUIExtentions.Runtime
+### Runtime
 
 #### GUI
 
@@ -14,7 +14,7 @@ Welcome to the IMGUIExtentions wiki!
 
 - Graph
 
-### UTJ.IMGUIExtentions.Runtime
+### Editor
 
 #### EditorGUI
 
