@@ -6,5 +6,5 @@ Extends the EditorGUILayout class
 
 ### Static Methods
 
-| Graph| Create a Graph on the EditorGUILayout Layer.|
+| [Graph](https://github.com/katsumasa/IMGUIExtentions/wiki/EditorGUILayout.Graph)| Create a Graph on the EditorGUILayout Layer.|
 |:-----------|------------:|
