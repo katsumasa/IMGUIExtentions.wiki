@@ -6,7 +6,7 @@ Welcome to the IMGUIExtentions wiki!
 
 ### Runtime
 
-#### GUI
+#### [GUI](https://github.com/katsumasa/IMGUIExtentions/wiki/GUI)
 
 - Graph
 
