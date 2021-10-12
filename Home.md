@@ -7,19 +7,9 @@ Welcome to the IMGUIExtentions wiki!
 ### Runtime
 
 #### [GUI](https://github.com/katsumasa/IMGUIExtentions/wiki/GUI)
-
-- Graph
-
-#### GUILayout
-
-- Graph
+#### [GUILayout](https://github.com/katsumasa/IMGUIExtentions/wiki/GUILayout)
 
 ### Editor
 
-#### EditorGUI
-
-- Graph
-
-#### EditorGUILayout
-
-- Graph
+#### [EditorGUI](https://github.com/katsumasa/IMGUIExtentions/wiki/EditorGUI)
+#### [EditorGUILayout](https://github.com/katsumasa/IMGUIExtentions/wiki/EditorGUILayout)
