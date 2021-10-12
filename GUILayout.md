@@ -6,5 +6,5 @@ Extends the GUILayout class
 
 ### Static Methods
 
-| Graph| Create a Graph on the GUILayout Layer.|
+| [Graph](https://github.com/katsumasa/IMGUIExtentions/wiki/GUILayout.Graph)| Create a Graph on the GUILayout Layer.|
 |:-----------|------------:|
