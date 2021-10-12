@@ -1,5 +1,5 @@
 Welcome to the IMGUIExtentions wiki!
 
-## インストール
+## Install
 
-## スクリプトリファレンス
+### Script Reference
