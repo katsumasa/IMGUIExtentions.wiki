@@ -6,5 +6,5 @@ Extends the GUI class
 
 ### Static Methods
 
-| Graph| グラフを描画します|
+| Graph| Create a Graph on the GUI Layer.|
 |:-----------|------------:|
